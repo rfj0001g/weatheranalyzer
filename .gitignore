@@ -1,0 +1,33 @@
+# === Specific Files ==
+autumn_evaluations/
+# === Python/Pip Environment ===
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# === Project-Specific Data Inputs & Outputs ===
+# Ignores large raw input files and generated report assets
+*.csv
+*.xlsx
+*.xls
+plots/
+climate_visualizations/
+
+# OVERRIDE: Explicitly allow tracking for this specific sample CSV
+!weather_data.csv
+
+# === IDE & Text Editors ===
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# === System Files ===
+.DS_Store
+Thumbs.db
